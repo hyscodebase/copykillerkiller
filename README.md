@@ -85,3 +85,7 @@ python3 copykillerkiller/scripts/verify_docx.py "원본.docx" "검토용 사본.
 ```sh
 COPYKILLER_RENDER_TEST=1 python3 -B -m unittest discover -s tests
 ```
+
+## 라이선스
+
+홍유석이 권리를 보유한 원본 스킬·코드·테스트·문서는 [MIT 라이선스](LICENSE)를 따릅니다. 카피킬러 상표·제3자 자료 및 권리가 확인되지 않은 기여분은 적용 대상이 아닙니다. 자세한 범위는 [라이선스 적용 범위](copykillerkiller/LICENSE-SCOPE.md)를 참고하세요.
